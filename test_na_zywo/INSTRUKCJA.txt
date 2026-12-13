@@ -1,12 +1,7 @@
 TEST ROZPOZNAWANIA LITER PJM
 
-Potrzebne: komputer z Windows, kamera i lampka. Test trwa ok. 15 minut.
-Nic nie trzeba instalować.
 
-1. Rozpakuj ten folder (np. na Pulpit).
-2. Kliknij dwukrotnie TestPJM.exe.
-   Jeśli Windows pokaże „System Windows ochronił ten komputer”:
-   kliknij „Więcej informacji”, potem „Uruchom mimo to”.
+1. Rozpakuj ten folder.
 3. Rób to, co pokazuje program.
 4. Na koniec kliknij folder „wynik” prawym przyciskiem myszy
    -> Wyślij do -> Folder skompresowany (zip) i odeślij plik ZIP.
