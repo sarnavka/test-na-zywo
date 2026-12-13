@@ -13,4 +13,5 @@ Potrzebne: komputer z **Windows**, **kamera** i **lampka**. Test trwa ok. 15 min
 
 Program nie zapisuje zdjęć ani nagrań – tylko wyniki.
 
+filmik który pokazuje jak migać: https://www.youtube.com/watch?v=1UofccUa3U0&list=LL&index=10&t=1s 
 
