@@ -14,4 +14,4 @@ Potrzebne: komputer z **Windows**, **kamera** i **lampka**. Test trwa ok. 15 min
 Program nie zapisuje zdjęć ani nagrań – tylko wyniki.
 
 Szczegóły (dla prowadzącej badanie): [OPIS.md](OPIS.md).
-# test-na-zywo
+
